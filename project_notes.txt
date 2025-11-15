@@ -1,1 +1,1 @@
-Initial project notes
+Approach A from dev branch
