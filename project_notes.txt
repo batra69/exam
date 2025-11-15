@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Approach A from dev branch
+=======
+Approach B from feature-UID branch
+>>>>>>> feature-UID
